@@ -241,6 +241,7 @@ behaves on the air.
   [amoxu/Baofeng-UV-5RM-5RH-RE](https://github.com/amoxu/Baofeng-UV-5RM-5RH-RE)
 - Modem settings researched from the UV-K5 community's
   [messenger firmware](https://github.com/kamilsss655/uv-k5-firmware-custom)
-- Licensed under GPL-3.0, the same as the firmware it's built on. See `LICENSE`.
+- The firmware, firmware modifications and upstream tools remain under [GPL-3.0](LICENSE). Existing third-party notices and licenses still apply.
+- [MITNC-1.0](LICENSE-MITNC) applies only to pkkshadow’s original, independent work in [Boot Customizer](boot-customizer/), its [tests](security-tests/) and the [security notes](SECURITY.md). It excludes upstream material, firmware-derived code, third-party components and previously published binaries.
 
 Provided as is, with no warranty.

@@ -78,3 +78,8 @@ BACKUPS
   Each upload that touches settings saves the radio's old settings first, in the
   "backups" folder next to the program (settings_COMx_date_time.bin). Restores save a
   full before_restore_COMx_date_time.uv5rm there too.
+
+LICENSE
+  Original, independent Boot Customizer work by pkkshadow is licensed under
+  MITNC-1.0. See ../LICENSE-MITNC and the scope in ../README.md. Firmware
+  and upstream material retain their original licenses.
